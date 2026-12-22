@@ -35,30 +35,44 @@ Computer & Network Engineering Student @ Jazan University
 
 ## Featured Projects
 
-<div align="center">
+### AI &amp; Cloud
 
+<p align="center">
+<a href="https://github.com/AbdulazizMashnawi-NET/Daab-Buiness-Assistant">
+<img src="https://github-stats-extended.vercel.app/api/pin/?username=AbdulazizMashnawi-NET&repo=Daab-Buiness-Assistant&theme=github_dark&hide_border=true&description_lines_count=2" alt="Daab-Buiness-Assistant" />
+</a>
+<a href="https://github.com/AbdulazizMashnawi-NET/Masar-Google-S1">
+<img src="https://github-stats-extended.vercel.app/api/pin/?username=AbdulazizMashnawi-NET&repo=Masar-Google-S1&theme=github_dark&hide_border=true&description_lines_count=2" alt="Masar-Google-S1" />
+</a>
+</p>
+
+### Networking &amp; Security
+
+<p align="center">
 <a href="https://github.com/AbdulazizMashnawi-NET/Smart-University-Network-Design">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=AbdulazizMashnawi-NET&repo=Smart-University-Network-Design&theme=github_dark&hide_border=true" />
+<img src="https://github-stats-extended.vercel.app/api/pin/?username=AbdulazizMashnawi-NET&repo=Smart-University-Network-Design&theme=github_dark&hide_border=true&description_lines_count=2" alt="Smart-University-Network-Design" />
 </a>
 <a href="https://github.com/AbdulazizMashnawi-NET/SecureChat-E2EE-Simulator">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=AbdulazizMashnawi-NET&repo=SecureChat-E2EE-Simulator&theme=github_dark&hide_border=true" />
+<img src="https://github-stats-extended.vercel.app/api/pin/?username=AbdulazizMashnawi-NET&repo=SecureChat-E2EE-Simulator&theme=github_dark&hide_border=true&description_lines_count=2" alt="SecureChat-E2EE-Simulator" />
 </a>
-
-<a href="https://github.com/AbdulazizMashnawi-NET/Jazan-Uni-SUC-Manager">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=AbdulazizMashnawi-NET&repo=Jazan-Uni-SUC-Manager&theme=github_dark&hide_border=true" />
-</a>
-<a href="https://github.com/AbdulazizMashnawi-NET/Shipping-Company-Database">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=AbdulazizMashnawi-NET&repo=Shipping-Company-Database&theme=github_dark&hide_border=true" />
-</a>
-
 <a href="https://github.com/CNET463-Team-T01/zero-trust-hybrid-network-lab">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=CNET463-Team-T01&repo=zero-trust-hybrid-network-lab&theme=github_dark&hide_border=true" />
+<img src="https://github-stats-extended.vercel.app/api/pin/?username=CNET463-Team-T01&repo=zero-trust-hybrid-network-lab&theme=github_dark&hide_border=true&description_lines_count=2" alt="zero-trust-hybrid-network-lab" />
 </a>
 <a href="https://github.com/CNET463-Team-T01/exposure-incident-response-assurance">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=CNET463-Team-T01&repo=exposure-incident-response-assurance&theme=github_dark&hide_border=true" />
+<img src="https://github-stats-extended.vercel.app/api/pin/?username=CNET463-Team-T01&repo=exposure-incident-response-assurance&theme=github_dark&hide_border=true&description_lines_count=2" alt="exposure-incident-response-assurance" />
 </a>
+</p>
 
-</div>
+### Web &amp; Databases
+
+<p align="center">
+<a href="https://github.com/AbdulazizMashnawi-NET/Jazan-Uni-SUC-Manager">
+<img src="https://github-stats-extended.vercel.app/api/pin/?username=AbdulazizMashnawi-NET&repo=Jazan-Uni-SUC-Manager&theme=github_dark&hide_border=true&description_lines_count=2" alt="Jazan-Uni-SUC-Manager" />
+</a>
+<a href="https://github.com/AbdulazizMashnawi-NET/Shipping-Company-Database">
+<img src="https://github-stats-extended.vercel.app/api/pin/?username=AbdulazizMashnawi-NET&repo=Shipping-Company-Database&theme=github_dark&hide_border=true&description_lines_count=2" alt="Shipping-Company-Database" />
+</a>
+</p>
 
 <br>
 
@@ -94,26 +108,21 @@ Computer & Network Engineering Student @ Jazan University
 
 ## Certifications & Credentials
 
-**Verified course badges** (Cisco Networking Academy, via Credly):
-<p align="left">
-  <a href="https://www.credly.com/badges/a179547a-c579-40ab-8325-c3c371f5c499/public_url" target="_blank">
-    <img src="python-essentials-1.png" alt="Cisco Python Essentials 1" width="80" />
-  </a>
-  &nbsp;
-  <a href="https://www.credly.com/badges/d649e012-a588-414b-be9f-fcbc4869978f/public_url" target="_blank">
-    <img src="python-essentials-2.png" alt="Cisco Python Essentials 2" width="80" />
-  </a>
-  &nbsp;
-  <a href="https://www.credly.com/badges/a0877d18-18ce-4e9d-950b-34caed32699f/public_url" target="_blank">
-    <img src="cisco-linux-essentials.png" alt="Cisco Linux Essentials" width="80" />
-  </a>
-  &nbsp;
-  <a href="https://www.credly.com/badges/74cd7984-f8cb-4439-814f-d6d1c7f206a4/public_url" target="_blank">
-    <img src="cisco-ccna-itn.png" alt="Cisco CCNA: Introduction to Networks" width="80" />
-  </a>
+**Course &amp; program badges:**
+
+<p align="center">
+<a href="https://www.credly.com/badges/a179547a-c579-40ab-8325-c3c371f5c499/public_url"><img src="python-essentials-1.png" alt="Cisco Python Essentials 1" width="90" /></a>
+&nbsp;
+<a href="https://www.credly.com/badges/d649e012-a588-414b-be9f-fcbc4869978f/public_url"><img src="python-essentials-2.png" alt="Cisco Python Essentials 2" width="90" /></a>
+&nbsp;
+<a href="https://www.credly.com/badges/a0877d18-18ce-4e9d-950b-34caed32699f/public_url"><img src="cisco-linux-essentials.png" alt="Cisco Linux Essentials" width="90" /></a>
+&nbsp;
+<a href="https://www.credly.com/badges/74cd7984-f8cb-4439-814f-d6d1c7f206a4/public_url"><img src="cisco-ccna-itn.png" alt="Cisco CCNA: Intro to Networks" width="90" /></a>
+&nbsp;
+<img src="mckinsey-forward.png" alt="McKinsey.org Forward Program" width="90" />
 </p>
 
-<sub>These are course-completion badges, not professional certifications. CCNA 200-301 is my next exam target.</sub>
+<sub>These are course and program completion badges, not professional certifications. CCNA 200-301 is my next exam target.</sub>
 
 <br><br>
 
@@ -135,23 +144,23 @@ Computer & Network Engineering Student @ Jazan University
 <table>
   <tr>
     <th align="center" width="33%">Languages &amp; Scripting</th>
-    <th align="center" width="33%">Systems, Networking &amp; Tooling</th>
+    <th align="center" width="33%">Cloud, Systems &amp; Tooling</th>
     <th align="center" width="33%">Databases &amp; Web</th>
   </tr>
   <tr>
     <td align="center" valign="top">
       <br>
-      <img src="https://skillicons.dev/icons?i=python,bash,c,cpp,js&perline=3" alt="Languages" />
+      <img src="https://skillicons.dev/icons?i=python,ts,js,bash,powershell,html,css&perline=3" alt="Languages" />
       <br><br>
     </td>
     <td align="center" valign="top">
       <br>
-      <img src="https://skillicons.dev/icons?i=linux,docker,git,github,postman,vscode&perline=3" alt="Systems & Tooling" />
+      <img src="https://skillicons.dev/icons?i=linux,docker,git,github,githubactions,gcp,aws,terraform,vscode&perline=3" alt="Systems & Tooling" />
       <br><br>
     </td>
     <td align="center" valign="top">
       <br>
-      <img src="https://skillicons.dev/icons?i=mysql,postgres,flask,html,css&perline=3" alt="Databases & Web" />
+      <img src="https://skillicons.dev/icons?i=react,nodejs,express,vite,tailwind,flask,fastapi,postgres,firebase,dynamodb&perline=3" alt="Databases & Web" />
       <br><br>
     </td>
   </tr>
